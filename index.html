@@ -2,18 +2,19 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><title>Ossário</title>
-<link rel="stylesheet" href="css/jogo.css"><link rel="icon" href="assets/telas/cursor.png">
+<link rel="stylesheet" href="css/jogo.css"><link rel="stylesheet" href="css/passos.css"><link rel="icon" href="assets/telas/cursor.png">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
 </head>
 <body>
 <canvas id="tela"></canvas>
 <div class="camada" id="rotulos" hidden></div><div class="camada" id="hud" hidden></div>
 <div class="camada" id="morte" hidden></div><div class="camada" id="vitoria" hidden></div><div class="camada" id="veu"></div>
-<div class="camada" id="titulo"><div class="fundo"></div><canvas></canvas><div class="lado"><img class="letreiro" src="assets/telas/letreiro.webp" alt="Ossário"><div class="menu"></div></div><div class="versao">Primeiro ato, versão 0.1</div></div>
+<div class="camada" id="titulo"><div class="fundo"></div><canvas></canvas><div class="lado"><img class="letreiro" src="assets/telas/letreiro.webp" alt="Ossário"><div class="menu"></div></div><div class="versao">Primeiro ato</div></div>
 <div class="camada" id="paineis" style="z-index:20"></div>
 <div class="camada" id="carga"><img class="cranio" src="assets/telas/caveira.webp" alt=""><div class="barra"><i></i></div><p></p></div>
 <div id="vire"><i></i><p>Vire o celular de lado</p></div>
 <div id="naMao"></div><div id="dica" hidden></div>
+<script src="js/guarda.js"></script>
 <script type="module" src="js/jogo.js"></script>
 </body>
 </html>
