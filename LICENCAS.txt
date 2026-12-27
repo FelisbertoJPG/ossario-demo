@@ -2,4 +2,5 @@ OSSÁRIO, demonstração. O jogo, o código, os modelos, as imagens e os sons s�
 
 Modelos e pinturas: feitos com a Meshy e à mão, em código.
 Animações: Universal Animation Library 1 e 2, Quaternius (CC0).
+Harpa, piano, flauta, cordas, bumbo e gongo: VSCO 2 Community Edition, Versilian Studios (CC0).
 three.js: licença MIT, em vendor/LICENSE-three.txt.
