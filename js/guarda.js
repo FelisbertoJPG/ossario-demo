@@ -1,4 +1,4 @@
-(()=>{const n=[],v=e=>document.querySelector(e),a=e=>{const o=document.createElement("template");return o.innerHTML=e.trim(),o.content.firstElementChild};let d=!1,p=0,f=null;const b=async e=>{try{return await navigator.clipboard.writeText(e),!0}catch{const o=document.createElement("textarea");o.value=e,o.style.cssText="position:fixed;left:-999px",document.body.append(o),o.select();let t=!1;try{t=document.execCommand("copy")}catch{}return o.remove(),t}},h=()=>{let e="";try{e=f?.()??""}catch{}return`OSSÁRIO, relatório de erro
+(()=>{const n=[],v=e=>document.querySelector(e),a=e=>{const o=document.createElement("template");return o.innerHTML=e.trim(),o.content.firstElementChild};let d=!1,p=0,f=null;const b=async e=>{try{return await navigator.clipboard.writeText(e),!0}catch{const o=document.createElement("textarea");o.value=e,o.style.cssText="position:fixed;left:-999px",document.body.append(o),o.select();let t=!1;try{t=document.execCommand("copy")}catch{}return o.remove(),t}},h=()=>{let e="";try{e=f?.()??""}catch{}return`OSSUARIUM, relatório de erro
 ${e||`Navegador: ${navigator.userAgent}`}
 
 ${n.length?n.map(o=>`${o.n>1?`(${o.n} vezes) `:""}${o.t}`).join(`

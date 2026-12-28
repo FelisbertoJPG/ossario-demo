@@ -1,6 +1,7 @@
-OSSÁRIO, demonstração. O jogo, o código, os modelos, as imagens e os sons são do dono do jogo: todos os direitos reservados.
+OSSUARIUM, demonstração. O jogo, o código, os modelos, as imagens e os sons são do dono do jogo: todos os direitos reservados.
 
 Modelos e pinturas: uma parte esculpida em código, outra gerada com a Meshy, ferramenta de inteligência artificial. Código escrito com ajuda de um assistente de inteligência artificial.
 Animações: Universal Animation Library 1 e 2, Quaternius (CC0).
 Harpa, piano, flauta, cordas, bumbo e gongo: VSCO 2 Community Edition, Versilian Studios (CC0).
+Vozes: HaelDB (opengameart.org), WelvynZPorterSamples e MrFossy (freesound.org), CC0.
 three.js: licença MIT, em vendor/LICENSE-three.txt.
