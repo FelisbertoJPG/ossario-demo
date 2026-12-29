@@ -1,1 +1,1 @@
-export const VERSAO="0.2.0-alfa";
+export const VERSAO="0.2.0-alfa",MONTAGEM="964e82e",VERSAO_INTEIRA=`${VERSAO} ${MONTAGEM}`;
